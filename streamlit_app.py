@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-st.title('🎈 Machine Learning App')
+st.title('📠 Machine Learning App')
 
 st.info('This is ML app!')
 
@@ -46,3 +46,8 @@ with st.expander('Input features'):
   input_df
   st.write('**combined pengiune**')
   input_penguins
+
+#encode
+encode = ['island', 'gender']
+df_penguins = pd.get_dummis(input_penguins, prefix=encode)
+df_penguins
