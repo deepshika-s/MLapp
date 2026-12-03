@@ -11,8 +11,8 @@ with st.expander('Data'):
   df
   
   st.write('**X**')
-  X = df.drop('species', axis=1)
-  X 
+  x = df.drop('species', axis=1)
+  x 
 
   st.write('**y**')
   y =  df.species
@@ -20,4 +20,4 @@ with st.expander('Data'):
 
   with st.expander('Visualization'):
   #"species","island","bill_length_mm","bill_depth_mm","flipper_length_mm","body_mass_g","sex"
-  st.scatter_chart(data=df, x=bill_length_mm, y=body_mass_g, color=species)
+  st.scatter_chart(data=df, x='bill_length_mm', y='body_mass_g', color='species')
