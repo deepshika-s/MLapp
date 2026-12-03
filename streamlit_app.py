@@ -33,7 +33,7 @@ with st.sidebar:
   
   #create
   data = { 'island':island,
-          'gender' : gender,
+          'sex' : gender,
           'bill_length_mm' : bill_length_mm,
           'bill_depth_mm' : bill_depth_mm,
           'flipper_length_mm' : flipper_length_mm,
@@ -48,6 +48,6 @@ with st.expander('Input features'):
   input_penguins
 
 #encode
-encode = ['island', 'gender']
+encode = ['island', 'sex']
 df_penguins = pd.get_dummis(input_penguins, prefix=encode)
 df_penguins
