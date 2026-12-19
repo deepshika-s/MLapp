@@ -11,12 +11,12 @@ with st.expander('Data'):
   df
   
   st.write('**X**')
-  x = df.drop('species', axis=1)
-  x 
+  x_raw = df.drop('species', axis=1)
+  x_raw 
 
   st.write('**y**')
-  y =  df.species
-  y
+  y_raw =  df.species
+  y_raw
 
 with st.expander('Data visualization'):
   #"species","island","bill_length_mm","bill_depth_mm","flipper_length_mm","body_mass_g","sex"
@@ -56,7 +56,7 @@ def target_encode(val):
 
 y = y_raw.apply(target_encode)
 y
-y_raw
+
 
 
 with st.expander('Input features'):
