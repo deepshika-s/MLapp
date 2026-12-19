@@ -47,7 +47,7 @@ with st.expander('Input features'):
   input_df
   st.write('**combined pengiune**')
   input_penguins
-  input_row
+
 
 #data preparation
 #encode x
