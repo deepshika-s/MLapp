@@ -69,7 +69,7 @@ y_raw
 
 with st.expander('Data preparation'):
   st.write('**Encoded input penquines ( x )**')
-  input_raw
+  input_row
   st.write('**Encode y**')
 
 
