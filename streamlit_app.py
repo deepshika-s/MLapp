@@ -22,6 +22,7 @@ with st.expander('Data visualization'):
   #"species","island","bill_length_mm","bill_depth_mm","flipper_length_mm","body_mass_g","sex"
   st.scatter_chart(data=df, x='bill_length_mm', y='body_mass_g', color='species')
 
+#input features
 with st.sidebar:
   st.header('Input features')
   island = st.selectbox('island', ('Biscoe', 'Dream', 'Torgersen'))
@@ -41,7 +42,15 @@ with st.sidebar:
   input_df = pd.DataFrame(data, index=[0])
   input_penguins = pd.concat([input_df, x_raw], axis=0)
 
-#encode
+with st.expander('Input features'):
+  st.write('**input pengiune**')
+  input_df
+  st.write('**combined pengiune**')
+  input_penguins
+  input_row
+
+#data preparation
+#encode x
 encode = ['island', 'sex']
 df_penguins = pd.get_dummies(input_penguins, prefix=encode)
 input_row = df_penguins[:1]
@@ -58,12 +67,13 @@ y = y_raw.apply(target_encode)
 y
 y_raw
 
+with st.expander('Data preparation'):
+  st.write('**Encoded input penquines ( x )**')
+  input_raw
+  st.write('**Encode y**')
 
 
-with st.expander('Input features'):
-  st.write('**input pengiune**')
-  input_df
-  st.write('**combined pengiune**')
-  input_penguins
-  input_row
+
+
+
 
