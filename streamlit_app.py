@@ -72,9 +72,14 @@ with st.expander('Data preparation'):
   st.write('**Encode y**')
   y
 
-#Model trainning
+#Model trainning and inference
+#Train the ML model
 clf = RandomForestClassifier()
 clf.fit(x_raw, y)
+
+##Apply model to make predictions
+prediction = clf.predict(input_row)
+prediction_prob = clf.predict_prob(input_row)
 
 
 
