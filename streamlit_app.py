@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
 
 st.title('📠 Machine Learning App')
 
@@ -70,6 +71,13 @@ with st.expander('Data preparation'):
   input_row
   st.write('**Encode y**')
   y
+
+#Model trainning
+clf = RandomForestClassifier()
+clf.fit(x_raw, y)
+
+
+
 
 
 
